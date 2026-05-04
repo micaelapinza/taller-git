@@ -6,7 +6,7 @@
 
 def main():
     nombre = input("Como te llamas:")
-    print("Hola",nombre,"Bienvenido a mi mundo")
+    print("Hola",nombre,"Bienvenido al mundo de la programacion")
 
 if __name__ =="__main__":
     main()
